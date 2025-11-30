@@ -32,8 +32,9 @@ It includes:
 ## 📂 Project Structure
 ```python
 .
-├── Mandelbort.py                # Mandelbrot renderer + GUI zoom
-├── Mandelbort_color.py    # Color palette & smooth color interpolation
+├── Mandelbrot.py                # Mandelbrot renderer + GUI zoom
+├── Mandelbrot_color.py          # Color palette & smooth color interpolation
+├── mandelbrot_palette.txt       # Color list 
 └── README.md
 ```
 ---
@@ -124,7 +125,7 @@ Make sure both files are placed in the same directory:
 
 Simply run:
 ```bash
-python Mandelbort.py
+python Mandelbrot.py
 ```
 
 A window titled "Mandelbrot Zoom (float64)" will appear.
